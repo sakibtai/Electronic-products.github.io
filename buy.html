@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Buy Now Form</title>
+    <style>
+        body {
+            background: #ab9001;
+            padding: 20px;
+        }
+
+        .form-box {
+            background: white;
+            padding: 30px;
+            max-width: 600px;
+            margin: auto;
+            border-radius:20px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 8px;
+            margin-bottom: 12px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            width: 103%;
+            padding: 10px;
+            background: #ab9001;
+            border: none;
+            color: white;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+<div class="form-box">
+	<form>
+        <input type="text" placeholder="Full Name">
+        <input type="tel" placeholder="Mobile Number">
+        <input type="email" placeholder="Email (optional)">
+		<input type="text" placeholder="House / Flat No.">
+        <input type="text" placeholder="Area / Locality">
+        <input type="text" placeholder="City">
+        <input type="text" placeholder="State">
+        <input type="number" placeholder="Pincode">
+        <select>
+            <option value="">Select Payment Method</option>
+            <option value="COD">Cash on Delivery</option>
+        </select>
+	<button type="submit" onclick="alert('Order Successfully')">Submit Order</button>
+    </form>
+</div>
+</body>
+</html>
